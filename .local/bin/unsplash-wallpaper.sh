@@ -24,7 +24,7 @@ if [[ -z "$IMAGE_URL" || "$IMAGE_URL" == "null" ]]; then
 fi
 
 # 3. Download the wallpaper
-FILE_PATH="${SAVE_DIR}/Unsplash_${PHOTO_ID}.jpeg"
+FILE_PATH="${SAVE_DIR}/${PHOTO_ID}.jpeg"
 curl -s -L "$IMAGE_URL" -o "$FILE_PATH"
 
 echo "Downloaded wallpaper to: $FILE_PATH"
