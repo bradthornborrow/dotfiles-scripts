@@ -34,5 +34,5 @@ if [ "$GDMSESSION" == "gnome" ] || [ "$GDMSESSION" == "ubuntu" ]; then
     gsettings set org.gnome.desktop.background picture-uri "file://$FILE_PATH"
     gsettings set org.gnome.desktop.background picture-uri-dark "file://$FILE_PATH"
 else
-    feh --bg-scale "$FILE_PATH"
+    feh --bg-scale "$FILE_PATH" 2> /dev/null
 fi
