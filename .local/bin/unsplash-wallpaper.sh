@@ -3,7 +3,11 @@
 # Configuration
 ACCESS_KEY="$UNSPLASH_API_KEY"
 SAVE_DIR="$HOME/.local/share/backgrounds"
+<<<<<<< HEAD
 QUERY="night,space" # Optional: comma-separated search terms
+=======
+QUERY="night" # Optional: comma-separated search terms
+>>>>>>> e0bc4d4 (Update unsplash script)
 ORIENTATION="landscape"  # Options: landscape, portrait, squarish
 
 # Ensure save directory exists
