@@ -3,7 +3,7 @@
 # Configuration
 ACCESS_KEY="$UNSPLASH_API_KEY"
 SAVE_DIR="$HOME/.local/share/backgrounds"
-QUERY="night,space" # Optional: comma-separated search terms
+QUERY="dark,nord,wallpaper" # Optional: comma-separated search terms
 ORIENTATION="landscape"  # Options: landscape, portrait, squarish
 
 # Ensure save directory exists
